@@ -1,8 +1,8 @@
-# How do I uninstall Gnosis VPN?
+## How do I uninstall Gnosis VPN?
 
 Run `sudo bash -c /var/lib/gnosis_vpn/uninstall.sh`
 
-# How do I restart Gnosis VPN client service?
+## How do I restart Gnosis VPN client service?
 
 ```bash
 # become root
