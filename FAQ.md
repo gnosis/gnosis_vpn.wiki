@@ -14,3 +14,8 @@ $ launchctl unload org.gnosis.vpn.plist
 # enable service
 $ launchctl load org.gnosis.vpn.plist
 ```
+
+## How do I upload log files for bug reports?
+
+Goto Settings -> Logs -> Extract logs to compress and save the log file.
+Visit https://log-uploader.gnosisvpn.io/ and upload the compressed log file.
