@@ -1,8 +1,10 @@
 ## How do I uninstall Gnosis VPN?
 
-Run `sudo bash -c /var/lib/gnosis_vpn/uninstall.sh`
+- in a terminal run `sudo bash -c /var/lib/gnosis_vpn/uninstall.sh`
 
 ## How do I restart Gnosis VPN client service?
+
+- in a terminal follow these steps
 
 ```bash
 # become root
@@ -17,5 +19,5 @@ $ launchctl load org.gnosis.vpn.plist
 
 ## How do I upload log files for bug reports?
 
-Goto Settings -> Logs -> Extract logs to compress and save the log file.
-Visit https://log-uploader.gnosisvpn.io/ and upload the compressed log file.
+- inside UI application go to *Settings* -> *Logs* -> *Extract logs* to save a compressed log file
+- visit https://log-uploader.gnosisvpn.io/ and upload the compressed log file
