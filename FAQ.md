@@ -12,9 +12,9 @@ $ sudo su -
 # navigate to service file
 $ cd /Library/LaunchDaemons/
 # disable service
-$ launchctl unload org.gnosis.vpn.plist
+$ launchctl unload com.gnosisvpn.gnosisvpnclient.plist
 # enable service
-$ launchctl load org.gnosis.vpn.plist
+$ launchctl load com.gnosisvpn.gnosisvpnclient.plist
 ```
 
 ## How do I upload log files for bug reports?
