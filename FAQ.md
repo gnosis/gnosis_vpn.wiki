@@ -1,3 +1,12 @@
+## How do I install Gnosis VPN on macOS?
+
+- download latest `GnosisVPN-Installer.pkg` from [releases](https://github.com/gnosis/gnosis_vpn/releases/latest)
+
+## How do I install Gnosis VPN on Debian?
+
+- download latest `gnosisvpn_<version>_amd64.deb` package from [releases](https://github.com/gnosis/gnosis_vpn/releases/latest)
+- in a terminal run `sudo apt install gnosisvpn_<version>_amd64.deb`
+
 ## How do I uninstall Gnosis VPN?
 
 - in a terminal run `sudo bash -c /var/lib/gnosisvpn/uninstall.sh`
