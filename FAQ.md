@@ -38,18 +38,6 @@ $ launchctl load com.gnosisvpn.gnosisvpnclient.plist
 
 - in a terminal run `sudo systemctl restart gnosisvpn.service`
 
-```bash
-# become root
-$ sudo su -
-# navigate to service file
-$ cd /Library/LaunchDaemons/
-# disable service
-$ launchctl unload com.gnosisvpn.gnosisvpnclient.plist
-# enable service
-$ launchctl load com.gnosisvpn.gnosisvpnclient.plist
-```
-
-
 ## How do I upload log files for bug reports?
 
 - inside UI application go to *Settings* -> *Logs* -> *Extract logs* to save a compressed log file
