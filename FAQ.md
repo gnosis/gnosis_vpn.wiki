@@ -17,7 +17,7 @@ $ sudo apt install ./gnosisvpn_<version>_amd64.deb
 
 ## How do I uninstall Gnosis VPN?
 
-- in a terminal run `sudo bash -c /var/lib/gnosis_vpn/uninstall.sh`
+- in a terminal run `sudo bash -c /var/lib/gnosisvpn/uninstall.sh`
 This step is mandatory when installing a newer version of Gnosis VPN. 
 The older version should be first uninstalled.
 
