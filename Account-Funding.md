@@ -49,20 +49,20 @@ Option B: Use Trust Wallet
 - Connect your wallet on Gnosis Chain.
 - Convert xHOPR → wxHOPR.
 
-# How To Fund Your Gnosis VPN Account
+# 3.1 How To Fund Your Gnosis VPN Account
 
 > [!IMPORTANT]
-> Ensure that your followed [Funding Requirements](#funding-requirements)
+> Ensure that you've followed [Funding Requirements](#funding-requirements)
 
 ## Fund Gnosis VPN
 
 - Once you have wxHOPR and xDAI in your wallet, open the Gnosis VPN app.
 - Use the QR code or copy address button to send both tokens to your funding address.
 
-# How To Top Up Your Gnosis VPN Account
+# 3.2 How To Top Up Your Gnosis VPN Account
 
 > [!IMPORTANT]
-> Ensure that your followed [Funding Requirements](#funding-requirements)
+> Ensure that you've followed [Funding Requirements](#funding-requirements)
 
 ## Top Up Gnosis VPN
 
