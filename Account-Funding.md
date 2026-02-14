@@ -67,5 +67,5 @@ Option B: Use Trust Wallet
 ## Top Up Gnosis VPN
 
 - Once you have wxHOPR and xDAI in your wallet, open the Gnosis VPN app.
-- Click on the wallet icon in the top right corner and a new window will open
-- Click on “Add funds” and you’ll see your EOA Address to top up xDAI as well as your Safe wallet address to top up wxHOPR
+- Click on the wallet icon in the top right corner and a new window will open.
+- Click on “Add funds” and you’ll see your EOA Address to top up xDAI as well as your Safe wallet address to top up wxHOPR.
