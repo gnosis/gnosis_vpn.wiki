@@ -22,5 +22,5 @@
 
 ## How do I fund or top up my Gnosis VPN Account?
 
-- [How To Fund Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#how-to-fund-your-gnosis-vpn-account)
-- [How To Top Up Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#how-to-top-up-your-gnosis-vpn-account)
+- [How To Fund Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#31-how-to-fund-your-gnosis-vpn-account)
+- [How To Top Up Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#32-how-to-top-up-your-gnosis-vpn-account)
