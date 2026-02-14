@@ -20,6 +20,7 @@
 - inside UI application go to *Settings* -> *Logs* -> *Extract logs* to save a compressed log file
 - visit https://log-uploader.gnosisvpn.io/ and upload the compressed log file
 
-## How do I fund my Gnosis VPN Account?
+## How do I fund or top up my Gnosis VPN Account?
 
-See [Account Funding](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding)
+- [How To Fund Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#how-to-fund-your-gnosis-vpn-account)
+- [How To Top Up Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#how-to-top-up-your-gnosis-vpn-account)
