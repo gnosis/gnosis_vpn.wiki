@@ -10,7 +10,7 @@
 - on macOS see [How do I uninstall Gnosis VPN on macOS?](https://github.com/gnosis/gnosis_vpn/wiki/macOS#how-do-i-uninstall-gnosis-vpn-on-macos)
 - on Debian see [How do I uninstall Gnosis VPN on Debian?](https://github.com/gnosis/gnosis_vpn/wiki/Debian#how-do-i-uninstall-gnosis-vpn-on-debian)
 
-## How do I restart Gnosis VPN client service on macOS?
+## How do I restart Gnosis VPN client service?
 
 - on macOS see [How do I restart Gnosis VPN client service on macOS?](https://github.com/gnosis/gnosis_vpn/wiki/macOS#how-do-i-restart-gnosis-vpn-client-service-on-macos)
 - on Debian see [How do I restart Gnosis VPN client service on Debian?](https://github.com/gnosis/gnosis_vpn/wiki/Debian#how-do-i-restart-gnosis-vpn-client-service-on-debian)
