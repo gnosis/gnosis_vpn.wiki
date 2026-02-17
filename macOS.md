@@ -16,11 +16,11 @@ The older version should be first uninstalled.
 
 ```bash
 # become root
-$ sudo su -
+sudo su -
 # navigate to service file
-$ cd /Library/LaunchDaemons/
+cd /Library/LaunchDaemons/
 # disable service
-$ launchctl unload com.gnosisvpn.gnosisvpnclient.plist
+launchctl unload com.gnosisvpn.gnosisvpnclient.plist
 # enable service
-$ launchctl load com.gnosisvpn.gnosisvpnclient.plist
+launchctl load com.gnosisvpn.gnosisvpnclient.plist
 ```
