@@ -8,7 +8,7 @@
 This step is mandatory when installing a newer version of Gnosis VPN. 
 The older version should be first uninstalled.
 
-- in a terminal run `sudo bash -c "/Library/Application\ Support/GnosisVPN/uninstall.sh"`
+- in a terminal run `sudo /Library/Application\ Support/GnosisVPN/uninstall.sh`
 
 # How do I restart Gnosis VPN client service on macOS?
 
