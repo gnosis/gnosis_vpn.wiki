@@ -12,8 +12,4 @@ The older version should be first uninstalled.
 
 # How do I restart Gnosis VPN client service on macOS?
 
-- in a terminal execute the following command
-
-```bash
-sudo launchctl kickstart -k system/com.gnosisvpn.gnosisvpnclient
-```
+- in a terminal run `sudo launchctl kickstart -k system/com.gnosisvpn.gnosisvpnclient`
