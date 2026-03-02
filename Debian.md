@@ -15,7 +15,7 @@ $ sudo apt install ./gnosisvpn_<version>_amd64.deb
 This step is mandatory when installing a newer version of Gnosis VPN. 
 The older version should be first uninstalled.
 
-- in a terminal run `sudo /var/lib/gnosisvpn/uninstall.sh`
+- in a terminal run `sudo apt remove gnosisvpn`
 
 # How do I restart Gnosis VPN client service on Debian?
 
