@@ -13,3 +13,14 @@ The older version should be first uninstalled.
 # How do I restart Gnosis VPN client service on macOS?
 
 - in a terminal run `sudo launchctl kickstart -k system/com.gnosisvpn.gnosisvpnclient`
+
+# Where is the Gnosis VPN identity stored on a Mac OS?
+
+- The identity is stored in `/Library/Application\ Support/GnosisVPN/.config`
+
+To get there do:
+
+```
+sudo su
+cd /Library/Application\ Support/GnosisVPN/
+```
