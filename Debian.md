@@ -1,13 +1,15 @@
 # How do I install Gnosis VPN on Debian?
 
 - download latest `gnosisvpn_<version>_amd64.deb` package from [releases](https://github.com/gnosis/gnosis_vpn/releases/latest)
-- in a terminal follow these steps
+- move the debian package to `/tmp` folder to follow ease apt access
+- then run the installation procedure
+- in a terminal these steps look as follows:
 
 ```bash
-# assuming download to default location
-$ cd ~/Downloads
-# replace <version> with actual version
-$ sudo apt install ./gnosisvpn_<version>_amd64.deb
+# assuming download to default location, move to tmp, replace <version> and <arch> placeholders
+$ cp ~/Downloads/gnosisvpn_<version>_<arch>.deb /tmp/
+# run installation procedure including dependency resolution
+$ sudo apt install /tmp/gnosisvpn_<version>_<arch>.deb
 ```
 
 # How do I uninstall Gnosis VPN on Debian?
