@@ -17,7 +17,7 @@
 ## Upload log files for bug reports
 
 - inside UI application go to *Settings* -> *Logs* -> *Extract logs* to save a compressed log file
-- visit https://log-uploader.gnosisvpn.io/ and upload the compressed log file
+- visit [Log Uploader](https://log-uploader.gnosisvpn.com/) and upload the compressed log file
 
 ## Fund and Top Up Account
 
