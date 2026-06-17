@@ -23,3 +23,7 @@
 
 - [How To Fund Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#31-how-to-fund-your-gnosis-vpn-account)
 - [How To Top Up Your Gnosis VPN Account](https://github.com/gnosis/gnosis_vpn/wiki/Account-Funding#32-how-to-top-up-your-gnosis-vpn-account)
+
+## Docs
+
+Full documentation for users can be found at [https://docs.vpn.gnosis.eth.limo](http://docs.vpn.gnosis.eth.limo)
