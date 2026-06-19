@@ -26,4 +26,5 @@
 
 ## Docs
 
-Full documentation for users can be found at [https://docs.vpn.gnosis.eth.limo](http://docs.vpn.gnosis.eth.limo)
+- Full documentation for users can be found at [https://docs.vpn.gnosis.eth.limo](http://docs.vpn.gnosis.eth.limo)
+- Documentation for LLMs can be found at [https://docs.vpn.gnosis.eth.limo/llms.txt](http://docs.vpn.gnosis.eth.limo/llms.txt)
